@@ -12,12 +12,12 @@ img {
 
 ul {
     margin: 0;
-    padding: 10px;
+    padding: 15px;
     background-color: rgb(37, 37, 37);
     overflow: hidden;
     list-style-type: none;
     display: flex;
-    gap: 300px;
+    gap: 150px;
     justify-content: none;
 
 }
@@ -107,4 +107,12 @@ footer li a {
 
 .DA {
     background-color: rgb(187, 238, 110);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 250px;
+    gap: 5px;
+    margin: 20px;
 }
